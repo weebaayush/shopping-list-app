@@ -1,16 +1,92 @@
-# React + Vite
+# 🛒 Shopping List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React shopping list application built to practice React Hooks such as **useState**, **useMemo**, and **useCallback**.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Search items in real-time
+* Case-insensitive search
+* Partial string matching
+* Check and uncheck items
+* Strike-through completed items
+* Optimized filtering with `useMemo`
+* Optimized event handlers with `useCallback`
+* Responsive and clean user interface
 
-## React Compiler
+## 🛠️ Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* Vite
+* JavaScript (ES6+)
+* CSS3
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+shopping-list-app/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+├── package.json
+└── vite.config.js
+```
+
+## 📸 Preview
+
+Users can:
+
+* Search for products using the search bar
+* Filter results instantly
+* Mark purchased items with checkboxes
+* Visually track completed items
+
+## ⚡ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/weebaayush/shopping-list-app.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd shopping-list-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 🎯 Learning Objectives
+
+This project demonstrates:
+
+* State management with `useState`
+* Memoization with `useMemo`
+* Function memoization with `useCallback`
+* Controlled form inputs
+* List rendering with `map()`
+* Conditional styling in React
+* React performance optimization techniques
+
+## 👨‍💻 Author
+
+**Aayush Gautam**
+
+GitHub: https://github.com/weebaayush
+
+LinkedIn: https://www.linkedin.com/in/weebaayush/
+
+##
